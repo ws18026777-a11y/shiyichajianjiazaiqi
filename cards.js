@@ -7,9 +7,9 @@ window.CARDS_DATA = {
       "device": "FP-1446A62D0D5D8E2D"
     },
     "ABC111": {
-      "type": "一天",
-      "expire": "一天",
-      "device": ""
+      "type": "一年",
+      "expire": "一年",
+      "device": "FP-451774C9736AA929"
     },
     "ABC123": {
       "type": "永久",
