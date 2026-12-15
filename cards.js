@@ -18,8 +18,8 @@ window.CARDS_DATA = {
     },
       "ABC888": {
       "type": "永久",
-      "expire": "永久",
-      "device": ""
+      "expire": "11",
+      "device": "FP-6D8EFA813AC048FF"
     },
     "ABC000": {
       "type": "永久",
